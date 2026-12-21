@@ -3,7 +3,7 @@
 
 package:
   name: r-prider
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 34a6cc78baf7c8e3e485072458483e63be6b51a671de6ad3e150f58313ec4ed6
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
